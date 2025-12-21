@@ -20,19 +20,20 @@ Building reliable backends, production-ready AI systems, and real-time voice ass
 
 <p align="left">
   <strong>Languages:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=python,javascript" alt="languages" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=python,javascript,c,cpp,html" alt="languages" /><br/><br/>
 
   <strong>Backend:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs" alt="backend" /><br/><br/>
+  FastAPI, Node.js<br/><br/>
 
   <strong>Databases:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="databases" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="databases" /><br/><br/>
 
   <strong>DevOps &amp; Tools:</strong><br/>
   <img src="https://skillicons.dev/icons?i=docker,git,linux" alt="devops-tools" />
 </p>
 
 **AI / ML Stack:** OpenAI (GPT series), RAG, Whisper, speech-to-text (STT), text-to-speech (TTS), vector search.
+**Embedded Systems:** C, Embedded C, C++.
 
 ***
 
