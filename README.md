@@ -23,7 +23,7 @@ Building reliable backends, production-ready AI systems, and real-time voice ass
   <img src="https://skillicons.dev/icons?i=python,javascript,c,cpp,html" alt="languages" /><br/><br/>
 
   <strong>Backend:</strong><br/>
-  FastAPI, Node.js<br/><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi" alt="backend" /><br/><br/>
 
   <strong>Databases:</strong><br/>
   <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="databases" /><br/><br/>
