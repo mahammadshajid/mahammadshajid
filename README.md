@@ -2,7 +2,7 @@
 <h3 align="center">Backend Developer&nbsp;|&nbsp;AI &amp; LLM Engineer</h3>
 
 <p align="center">
-Building reliable backends, production-ready AI systems, and real-time voice assistants.
+Building reliable backends, production-ready AI Chatbots, and real-time voice assistants.
 </p>
 
 ***
