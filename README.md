@@ -2,7 +2,7 @@
 <h3 align="center">Backend Developer&nbsp;|&nbsp;AI &amp; LLM Engineer</h3>
 
 <p align="center">
-Building reliable backends, production-ready AI Chatbots, and real-time voice assistants.
+Building reliable backends, production-ready AI systems, and real-time voice assistants.
 </p>
 
 ***
@@ -47,6 +47,7 @@ Building reliable backends, production-ready AI Chatbots, and real-time voice as
 
 ***
 
+<!--
 ## 📊 GitHub Stats
 
 <p align="left">
@@ -60,8 +61,9 @@ Building reliable backends, production-ready AI Chatbots, and real-time voice as
 </p>
 
 ***
+-->
 
 ## 🤝 Let’s Connect
 
-- LinkedIn: [linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/mahammad-shajid-tadimarri-109ba2397?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-- Email: mahammadshajid21@gmail.com
+- LinkedIn: [linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com)
+- Email: mahammadshajid@gmail.com
